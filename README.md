@@ -395,3 +395,4 @@ This list is a collection of websites, directories, communities, and platforms w
 | BuzzFeed News                                            | https://www.buzzfeednews.com/                                               | Blog               | 87                    | High Impact    |
 | Sitejabber                                               | https://www.sitejabber.com/                                                 | Directory          | 74                    | High Impact    |
 | SaasGenius                                               | https://www.saasgenius.com/get-listed/                                      | Directory          | 41                    | Medium Impact  |
+| SaaSCity                                                 | https://saascity.io/                                                          | Directory          | 64                    | Medium Impact  |
